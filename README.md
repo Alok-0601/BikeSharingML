@@ -9,7 +9,7 @@ The task is a regression problem: given historical data on weather conditions, t
 
 ## Dataset
 
-The dataset comes from the Kaggle Bike Sharing Demand competition and contains hourly rental records along with features like temperature, humidity, windspeed, season, and whether the day is a holiday or working day.
+The datasetcomes from the Kaggle Bike Sharing Demand competition and contains hourly rental records along with features like temperature, humidity, windspeed, season, and whether the day is a holiday or working day.
 
 The target variable count is the total number of rentals per hour, broken down into:
 --> casual — non-registered, spontaneous riders
