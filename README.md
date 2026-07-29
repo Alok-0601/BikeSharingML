@@ -40,10 +40,6 @@ Gradient Boosting Regressor (GBDT)
 - Same tuning approach as GBDT
 
 
-Both models were trained separately on casual_log and registered_log, with predictions exponentiated back and clipped at zero before summing.
-
-
-
 
 
 Giving more weight to the better-performing GBDT model produced the best result — a sensible outcome since weighted ensembles work best when models have meaningfully different error profiles rather than just different magnitudes.
