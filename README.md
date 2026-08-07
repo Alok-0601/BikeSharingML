@@ -4,7 +4,7 @@
 
 Predicting how many bikes will be rented at any given hour sounds simple on the surface — but the demand is shaped by a surprisingly complex mix of time, weather, and human behavior. A Tuesday morning rush hour looks nothing like a Sunday afternoon, and a rainy day completely changes the picture regardless of the time. This project tackles that complexity using ensemble learning on the Kaggle Bike Sharing Demand dataset.
 
-The task is a regression problem: given historical data on weather conditions, time, and rider type, predict the total hourly bike rental count. What makes this interesting is that casual riders and registered commuters behave very differently, so rather than predicting total count directly, the models predict casual and registered rentals separately and combine them — a classic target decomposition strategy that significantly improves accuracy.
+The task is a regression problem: given historical data on weather conditions, time, and rider type, predict the total hourly bike rental count. What makes this interesting is that casual riders and registered commuters behave very differently, so rather than predicting total count directly, the models predict casual and registered rentals separately and combine them — a classic target decomposition strategy that significantly improves accuracy. 
 
 
 ## Dataset
